@@ -60,6 +60,8 @@ Open this repository's **Releases** page and choose:
 
 Verify against `checksums.txt` if you want. The binaries are currently not commercially code-signed, so Windows SmartScreen or macOS Gatekeeper may warn you. Check the source and checksum before running, or build from source (see Development).
 
+The macOS/Linux `.tar.gz` extracts to a folder of the same name containing `wbdk`, the READMEs, and LICENSE. Enter that folder before running the commands below.
+
 ### 2. Install
 
 Preview first:
@@ -78,7 +80,7 @@ Invoke-WebRequest 'https://github.com/fubaobei73-tech/workbuddy-delivery-kit/rel
 ```
 
 ```bash
-# macOS / Linux, in the extracted folder
+# macOS / Linux, after extracting and entering wbdk-darwin-arm64 (or your target folder)
 ./wbdk install --dry-run
 ```
 

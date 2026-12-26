@@ -60,6 +60,8 @@ WBDK 不能替你变聪明，也不会自动修改 Word/PPT 内容。它负责�
 
 可用 `checksums.txt` 校验下载文件。二进制目前没有商业代码签名，Windows SmartScreen 或 macOS Gatekeeper 可能提示；请核对来源和校验值后再决定是否运行，也可以直接从源码构建（见“开发”）。
 
+macOS / Linux 的 `.tar.gz` 解压后是一个同名文件夹（里面包含 `wbdk`、README 和 LICENSE）。先进入该文件夹，再执行下面的命令。
+
 ### 3. 安装
 
 先预览将要写什么：
@@ -78,7 +80,7 @@ Invoke-WebRequest 'https://github.com/fubaobei73-tech/workbuddy-delivery-kit/rel
 ```
 
 ```bash
-# macOS / Linux，在解压后的目录执行
+# macOS / Linux，解压后进入 wbdk-darwin-arm64（或对应目录）
 ./wbdk install --dry-run
 ```
 
