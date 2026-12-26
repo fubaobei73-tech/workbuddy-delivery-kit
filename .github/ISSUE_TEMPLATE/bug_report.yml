@@ -1,0 +1,52 @@
+name: Bug report / 问题反馈
+description: Something in WBDK did not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove secrets, personal paths, and private document contents.
+        For security vulnerabilities use GitHub private vulnerability reporting instead.
+  - type: input
+    id: wbdk-version
+    attributes:
+      label: WBDK version
+      placeholder: "output of `wbdk version`"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and WorkBuddy version
+      placeholder: "Windows 11 x64, WorkBuddy 5.x.y"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include the exact command or tool call if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: |
+        Output of `wbdk doctor` and, if safe to share, the relevant check-report summary.
+        Remove credentials and private data first.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues.
+          required: true
+        - label: I removed secrets and private document content from this report.
+          required: true

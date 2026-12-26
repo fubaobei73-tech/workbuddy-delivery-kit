@@ -1,0 +1,12 @@
+# Local builds and disposable test output
+/dist/
+/.tmp/
+/wbdk-runs/
+*.test
+coverage.out
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
